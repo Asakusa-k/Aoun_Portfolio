@@ -6,7 +6,7 @@ import {
 
 const EMAIL = 'aoundanish6@gmail.com';
 const PHONE = '03350204955';
-const LINKEDIN = 'https://www.linkedin.com/in/aoun-danish-87a12a449/';
+const LINKEDIN = 'https://www.linkedin.com/in/aoundanish/';
 const CV = 'https://www.dropbox.com/scl/fi/ibjn9uyyp5cm72abonlsd/Aoun-1.pdf?rlkey=nj2ww6p0qly1kzxw1v67wgxl0&st=t22mkl4p&dl=1';
 
 const nav = [
