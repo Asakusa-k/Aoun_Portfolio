@@ -4,10 +4,10 @@ import {
   Monitor, ShoppingBag, TrendingUp, BadgeCheck, GraduationCap, Sun, Moon,
 } from 'lucide-react';
 
-const EMAIL = 'aoundanish6@gmail.com';
+const EMAIL = 'aoundanish10@gmail.com';
 const PHONE = '03350204955';
 const LINKEDIN = 'https://www.linkedin.com/in/aoundanish/';
-const CV = 'https://www.dropbox.com/scl/fi/ibjn9uyyp5cm72abonlsd/Aoun-1.pdf?rlkey=nj2ww6p0qly1kzxw1v67wgxl0&st=t22mkl4p&dl=1';
+const CV = '/Aoun-Danish-CV.pdf';
 
 const nav = [
   { id: 'work', label: 'Work' },
@@ -30,6 +30,7 @@ const work = [
   { name: 'Solar Dream', type: 'WordPress · at Chimp Studio', url: 'https://solardream.co.uk', image: '/work/solardream.jpg' },
   { name: 'Ray Executive Cars', type: 'WordPress + social · at Chimp Studio', url: 'https://www.rayexecutivecars.co.uk', image: '/work/ray.jpg' },
   { name: 'MIK Plumbing', type: 'WordPress + social · at Chimp Studio', url: 'https://mikplumbing.com/', image: '/work/mikplumbing.jpg' },
+  { name: 'Game Hero', type: 'Shopify + social · freelance', url: 'https://gamehero.com/en', image: '/work/gamehero.jpg' },
 ];
 
 const moreWork = [
@@ -77,7 +78,7 @@ const certs = [
 ];
 
 const stats = [
-  { value: '9', label: 'websites built' },
+  { value: String(1 + work.length + moreWork.length), label: 'websites built' },
   { value: '6', label: 'brands designed for' },
   { value: '2023', label: 'freelancing since' },
   { value: '4', label: 'certifications' },
@@ -258,9 +259,11 @@ function App() {
           </a>
 
           <div className="grid sm:grid-cols-2 gap-4 md:gap-6 mt-4 md:mt-6">
-            {work.map((w) => (
-              <a key={w.name} href={w.url} target="_blank" rel="noopener noreferrer" className="reveal card group overflow-hidden">
-                <div className="p-3 pb-0">
+            {work.map((w, i) => {
+              const wide = work.length % 2 === 1 && i === work.length - 1;
+              return (
+              <a key={w.name} href={w.url} target="_blank" rel="noopener noreferrer" className={`reveal card group overflow-hidden ${wide ? 'sm:col-span-2 sm:grid sm:grid-cols-2 sm:items-center' : ''}`}>
+                <div className={`p-3 pb-0 ${wide ? 'sm:pb-3' : ''}`}>
                   {w.image ? (
                     <Browser src={w.image} alt={`${w.name} website`} className="group-hover:-translate-y-1 transition duration-500" />
                   ) : (
@@ -277,7 +280,8 @@ function App() {
                   <span className="w-9 h-9 shrink-0 rounded-full border border-line/10 grid place-items-center text-muted group-hover:bg-accent group-hover:text-onaccent group-hover:border-accent transition"><ArrowUpRight size={17} /></span>
                 </div>
               </a>
-            ))}
+              );
+            })}
           </div>
 
           <div className="reveal card p-5 md:p-7 mt-4 md:mt-6 grid md:grid-cols-2 gap-6">
