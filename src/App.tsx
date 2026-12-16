@@ -17,18 +17,21 @@ const nav = [
 ];
 
 const featured = {
-  name: 'Game Hero',
-  type: 'Shopify store · freelance',
-  url: 'https://gamehero.com/en',
-  image: '/work/gamehero.jpg',
-  summary: 'Shopify website work and social media designs for a gaming brand.',
-  tags: ['Shopify', 'E-commerce', 'Social media design'],
+  name: 'Solar Dream',
+  type: 'WordPress website · at Chimp Studio',
+  url: 'https://solardream.co.uk',
+  image: '/work/solardream.jpg',
+  summary: 'WordPress website for a UK solar installer, built to turn visitors into quote requests.',
+  tags: ['WordPress', 'Lead generation', 'Responsive'],
 };
 
+// Screenshots retaken at full screen (wider ratio). True Rest and ExtreemTek keep their original images.
+const FRESH = ['/work/solardream.jpg', '/work/ray.jpg', '/work/mikplumbing.jpg', '/work/gamehero.jpg'];
+
 const work = [
-  { name: 'Solar Dream', type: 'WordPress · at Chimp Studio', url: 'https://solardream.co.uk', image: '/work/solardream.jpg' },
   { name: 'Ray Executive Cars', type: 'WordPress + social · at Chimp Studio', url: 'https://www.rayexecutivecars.co.uk', image: '/work/ray.jpg' },
   { name: 'MIK Plumbing', type: 'WordPress + social · at Chimp Studio', url: 'https://mikplumbing.com/', image: '/work/mikplumbing.jpg' },
+  { name: 'Game Hero', type: 'Shopify + social · freelance', url: 'https://gamehero.com/en', image: '/work/gamehero.jpg' },
   { name: 'True Rest', type: 'Shopify store · via Digital Next', url: 'https://truerest.co.uk', image: '/work/truerest.jpg' },
   { name: 'ExtreemTek', type: 'Company website · at ExtreemTek', url: 'https://extreemtek.com', image: '/work/extreemtek.jpg' },
 ];
@@ -113,7 +116,7 @@ function Browser({ src, alt, className = '' }: { src: string; alt: string; class
         <span className="w-2 h-2 md:w-2.5 md:h-2.5 rounded-full bg-[#febc2e]/80" />
         <span className="w-2 h-2 md:w-2.5 md:h-2.5 rounded-full bg-[#28c840]/80" />
       </div>
-      <img src={src} alt={alt} loading="lazy" className="w-full aspect-[1134/600] object-cover object-top" />
+      <img src={src} alt={alt} loading="lazy" className={`w-full object-cover object-top ${FRESH.includes(src) ? 'aspect-[1536/674]' : 'aspect-[1134/600]'}`} />
     </div>
   );
 }
@@ -210,15 +213,15 @@ function App() {
 
           {/* Visual: desktop collage */}
           <div className="relative hidden lg:block h-[480px] hero-in" style={{ animationDelay: '200ms' }}>
-            <Browser src="/work/solardream.jpg" alt="Solar Dream website" className="absolute top-0 right-0 w-[78%] opacity-60 rotate-[3deg]" />
-            <Browser src="/work/gamehero.jpg" alt="Game Hero Shopify website" className="absolute top-20 left-0 w-[86%] float-slow" />
+            <Browser src="/work/ray.jpg" alt="Ray Executive Cars website" className="absolute top-0 right-0 w-[78%] opacity-60 rotate-[3deg]" />
+            <Browser src="/work/solardream.jpg" alt="Solar Dream website" className="absolute top-20 left-0 w-[86%] float-slow" />
             <span className="chip-float top-6 left-4 bg-[#95BF47] text-[#0b1a00]">Shopify</span>
             <span className="chip-float bottom-24 right-2 bg-[#21759B] text-white" style={{ animationDelay: '1.2s' }}>WordPress</span>
             <span className="chip-float bottom-6 left-16 bg-surface text-fg border border-line/10" style={{ animationDelay: '2.4s' }}>Meta Ads · SEO</span>
           </div>
           {/* Visual: mobile / tablet */}
           <div className="relative lg:hidden hero-in" style={{ animationDelay: '260ms' }}>
-            <Browser src="/work/gamehero.jpg" alt="Game Hero Shopify website" />
+            <Browser src="/work/solardream.jpg" alt="Solar Dream website" />
             <span className="absolute -top-3 right-3 text-[11px] font-bold px-3 py-1.5 rounded-full bg-[#95BF47] text-[#0b1a00] shadow-lg">Shopify</span>
           </div>
         </div>
