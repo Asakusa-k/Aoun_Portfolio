@@ -213,15 +213,15 @@ function App() {
 
           {/* Visual: desktop collage */}
           <div className="relative hidden lg:block h-[480px] hero-in" style={{ animationDelay: '200ms' }}>
-            <Browser src="/work/ray.jpg" alt="Ray Executive Cars website" className="absolute top-0 right-0 w-[78%] opacity-60 rotate-[3deg]" />
-            <Browser src="/work/solardream.jpg" alt="Solar Dream website" className="absolute top-20 left-0 w-[86%] float-slow" />
+            <Browser src="/work/mikplumbing.jpg" alt="MIK Plumbing website" className="absolute top-0 right-0 w-[78%] opacity-60 rotate-[3deg]" />
+            <Browser src="/work/ray.jpg" alt="Ray Executive Cars website" className="absolute top-20 left-0 w-[86%] float-slow" />
             <span className="chip-float top-6 left-4 bg-[#95BF47] text-[#0b1a00]">Shopify</span>
             <span className="chip-float bottom-24 right-2 bg-[#21759B] text-white" style={{ animationDelay: '1.2s' }}>WordPress</span>
             <span className="chip-float bottom-6 left-16 bg-surface text-fg border border-line/10" style={{ animationDelay: '2.4s' }}>Meta Ads · SEO</span>
           </div>
           {/* Visual: mobile / tablet */}
           <div className="relative lg:hidden hero-in" style={{ animationDelay: '260ms' }}>
-            <Browser src="/work/solardream.jpg" alt="Solar Dream website" />
+            <Browser src="/work/ray.jpg" alt="Ray Executive Cars website" />
             <span className="absolute -top-3 right-3 text-[11px] font-bold px-3 py-1.5 rounded-full bg-[#95BF47] text-[#0b1a00] shadow-lg">Shopify</span>
           </div>
         </div>
