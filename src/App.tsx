@@ -17,20 +17,20 @@ const nav = [
 ];
 
 const featured = {
-  name: 'True Rest',
-  type: 'Shopify store · via Digital Next',
-  url: 'https://truerest.co.uk',
-  image: '/work/truerest.jpg',
-  summary: 'Online store for a UK mattress brand, built to turn visitors into buyers.',
-  tags: ['Shopify', 'E-commerce', 'Klarna checkout'],
+  name: 'Game Hero',
+  type: 'Shopify store · freelance',
+  url: 'https://gamehero.com/en',
+  image: '/work/gamehero.jpg',
+  summary: 'Shopify website work and social media designs for a gaming brand.',
+  tags: ['Shopify', 'E-commerce', 'Social media design'],
 };
 
 const work = [
-  { name: 'ExtreemTek', type: 'Company website · at ExtreemTek', url: 'https://extreemtek.com', image: '/work/extreemtek.jpg' },
   { name: 'Solar Dream', type: 'WordPress · at Chimp Studio', url: 'https://solardream.co.uk', image: '/work/solardream.jpg' },
   { name: 'Ray Executive Cars', type: 'WordPress + social · at Chimp Studio', url: 'https://www.rayexecutivecars.co.uk', image: '/work/ray.jpg' },
   { name: 'MIK Plumbing', type: 'WordPress + social · at Chimp Studio', url: 'https://mikplumbing.com/', image: '/work/mikplumbing.jpg' },
-  { name: 'Game Hero', type: 'Shopify + social · freelance', url: 'https://gamehero.com/en', image: '/work/gamehero.jpg' },
+  { name: 'True Rest', type: 'Shopify store · via Digital Next', url: 'https://truerest.co.uk', image: '/work/truerest.jpg' },
+  { name: 'ExtreemTek', type: 'Company website · at ExtreemTek', url: 'https://extreemtek.com', image: '/work/extreemtek.jpg' },
 ];
 
 const moreWork = [
@@ -210,15 +210,15 @@ function App() {
 
           {/* Visual: desktop collage */}
           <div className="relative hidden lg:block h-[480px] hero-in" style={{ animationDelay: '200ms' }}>
-            <Browser src="/work/extreemtek.jpg" alt="ExtreemTek website" className="absolute top-0 right-0 w-[78%] opacity-60 rotate-[3deg]" />
-            <Browser src="/work/truerest.jpg" alt="True Rest Shopify store" className="absolute top-20 left-0 w-[86%] float-slow" />
+            <Browser src="/work/solardream.jpg" alt="Solar Dream website" className="absolute top-0 right-0 w-[78%] opacity-60 rotate-[3deg]" />
+            <Browser src="/work/gamehero.jpg" alt="Game Hero Shopify website" className="absolute top-20 left-0 w-[86%] float-slow" />
             <span className="chip-float top-6 left-4 bg-[#95BF47] text-[#0b1a00]">Shopify</span>
             <span className="chip-float bottom-24 right-2 bg-[#21759B] text-white" style={{ animationDelay: '1.2s' }}>WordPress</span>
             <span className="chip-float bottom-6 left-16 bg-surface text-fg border border-line/10" style={{ animationDelay: '2.4s' }}>Meta Ads · SEO</span>
           </div>
           {/* Visual: mobile / tablet */}
           <div className="relative lg:hidden hero-in" style={{ animationDelay: '260ms' }}>
-            <Browser src="/work/truerest.jpg" alt="True Rest Shopify store" />
+            <Browser src="/work/gamehero.jpg" alt="Game Hero Shopify website" />
             <span className="absolute -top-3 right-3 text-[11px] font-bold px-3 py-1.5 rounded-full bg-[#95BF47] text-[#0b1a00] shadow-lg">Shopify</span>
           </div>
         </div>
@@ -254,13 +254,13 @@ function App() {
               <h3 className="font-display text-2xl md:text-3xl font-extrabold text-fg mt-2">{featured.name}</h3>
               <p className="text-muted mt-2 leading-relaxed">{featured.summary}</p>
               <div className="flex flex-wrap gap-2 mt-5">{featured.tags.map((t) => <span key={t} className="tag">{t}</span>)}</div>
-              <span className="btn-primary self-start mt-7">Visit store <ArrowUpRight size={18} /></span>
+              <span className="btn-primary self-start mt-7">Visit site <ArrowUpRight size={18} /></span>
             </div>
           </a>
 
           <div className="grid sm:grid-cols-2 gap-4 md:gap-6 mt-4 md:mt-6">
             {work.map((w, i) => {
-              const wide = work.length % 2 === 1 && i === work.length - 1;
+              const wide = work.length % 2 === 1 && i === 0;
               return (
               <a key={w.name} href={w.url} target="_blank" rel="noopener noreferrer" className={`reveal card group overflow-hidden ${wide ? 'sm:col-span-2 sm:grid sm:grid-cols-2 sm:items-center' : ''}`}>
                 <div className={`p-3 pb-0 ${wide ? 'sm:pb-3' : ''}`}>
